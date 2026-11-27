@@ -1,0 +1,6 @@
+support_experience,customers,churn_rate_pct
+0. No tickets,1790,15.8
+"1. Ticket, no rating",147,15.6
+2. Bad experience (1-2),173,22.0
+3. Neutral (3),240,10.0
+4. Good experience (4-5),471,14.0

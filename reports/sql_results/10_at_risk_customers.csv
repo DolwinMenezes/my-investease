@@ -1,0 +1,311 @@
+customer_id,plan,acquisition_channel,avg_sessions_prior_30d,sessions_last_30d,change_pct
+C03720,Free,Social Ads,19.5,0,-100.0
+C04917,Premium,Social Ads,16.5,0,-100.0
+C02103,Free,Referral,16.0,0,-100.0
+C00528,Free,Organic Search,15.0,0,-100.0
+C02203,Premium,App Store,15.0,0,-100.0
+C01959,Free,App Store,14.0,0,-100.0
+C03706,Free,App Store,12.5,0,-100.0
+C02743,Free,Partner Bank,12.0,0,-100.0
+C02794,Free,Social Ads,12.0,0,-100.0
+C00670,Free,App Store,10.0,0,-100.0
+C01294,Free,Social Ads,10.0,0,-100.0
+C02356,Free,Social Ads,9.5,0,-100.0
+C00822,Premium,Social Ads,9.0,0,-100.0
+C01233,Premium,Organic Search,9.0,0,-100.0
+C01637,Free,Referral,9.0,0,-100.0
+C01763,Free,Partner Bank,9.0,0,-100.0
+C02718,Free,Social Ads,9.0,0,-100.0
+C03929,Free,Partner Bank,9.0,0,-100.0
+C01689,Free,Referral,8.5,0,-100.0
+C03123,Free,Social Ads,8.5,0,-100.0
+C03394,Free,App Store,8.5,0,-100.0
+C04278,Free,Partner Bank,8.5,0,-100.0
+C04438,Free,Organic Search,8.5,0,-100.0
+C00882,Free,Social Ads,8.0,0,-100.0
+C01781,Free,Organic Search,8.0,0,-100.0
+C03382,Free,Organic Search,8.0,0,-100.0
+C03626,Premium,Organic Search,8.0,0,-100.0
+C04839,Free,App Store,8.0,0,-100.0
+C00280,Premium,Social Ads,7.5,0,-100.0
+C01495,Free,Social Ads,7.5,0,-100.0
+C01898,Free,Organic Search,7.5,0,-100.0
+C02902,Free,App Store,7.5,0,-100.0
+C03230,Premium,App Store,7.5,0,-100.0
+C03821,Free,Organic Search,7.5,0,-100.0
+C04694,Premium,Social Ads,7.5,0,-100.0
+C00502,Free,Social Ads,7.0,0,-100.0
+C01747,Free,App Store,7.0,0,-100.0
+C02194,Free,Partner Bank,7.0,0,-100.0
+C02198,Premium,App Store,7.0,0,-100.0
+C04468,Free,App Store,7.0,0,-100.0
+C04513,Premium,Referral,7.0,0,-100.0
+C01246,Free,Social Ads,6.5,0,-100.0
+C01626,Free,Social Ads,6.5,0,-100.0
+C02303,Premium,App Store,6.5,0,-100.0
+C02944,Free,Social Ads,6.5,0,-100.0
+C01451,Premium,Social Ads,6.0,0,-100.0
+C02383,Free,Social Ads,6.0,0,-100.0
+C03564,Free,Referral,6.0,0,-100.0
+C03978,Free,App Store,6.0,0,-100.0
+C03999,Free,Organic Search,6.0,0,-100.0
+C04215,Free,Social Ads,6.0,0,-100.0
+C04595,Free,Social Ads,6.0,0,-100.0
+C00016,Free,Social Ads,5.5,0,-100.0
+C00108,Free,Partner Bank,5.5,0,-100.0
+C00458,Free,App Store,5.5,0,-100.0
+C00488,Free,Referral,5.5,0,-100.0
+C00742,Free,Referral,5.5,0,-100.0
+C00807,Free,Social Ads,5.5,0,-100.0
+C01987,Free,Social Ads,5.5,0,-100.0
+C02209,Free,Organic Search,5.5,0,-100.0
+C02721,Free,App Store,5.5,0,-100.0
+C03148,Premium,Social Ads,5.5,0,-100.0
+C04090,Free,Referral,5.5,0,-100.0
+C04444,Free,Social Ads,5.5,0,-100.0
+C04538,Free,Organic Search,5.5,0,-100.0
+C00024,Premium,Social Ads,5.0,0,-100.0
+C00809,Premium,Partner Bank,5.0,0,-100.0
+C01354,Free,Social Ads,5.0,0,-100.0
+C01733,Free,Social Ads,5.0,0,-100.0
+C01751,Free,Partner Bank,5.0,0,-100.0
+C02701,Free,Organic Search,5.0,0,-100.0
+C03051,Free,Organic Search,5.0,0,-100.0
+C03128,Free,Social Ads,5.0,0,-100.0
+C03214,Free,Social Ads,5.0,0,-100.0
+C03483,Free,Organic Search,5.0,0,-100.0
+C03773,Free,Social Ads,5.0,0,-100.0
+C03838,Free,Social Ads,5.0,0,-100.0
+C04921,Free,Social Ads,5.0,0,-100.0
+C00271,Premium,Partner Bank,4.5,0,-100.0
+C00531,Premium,App Store,4.5,0,-100.0
+C00757,Premium,Social Ads,4.5,0,-100.0
+C01098,Free,App Store,4.5,0,-100.0
+C02068,Free,Social Ads,4.5,0,-100.0
+C02381,Free,App Store,4.5,0,-100.0
+C02397,Free,Referral,4.5,0,-100.0
+C02427,Free,App Store,4.5,0,-100.0
+C02963,Free,Referral,4.5,0,-100.0
+C03075,Free,Referral,4.5,0,-100.0
+C03242,Free,Referral,4.5,0,-100.0
+C03849,Free,App Store,4.5,0,-100.0
+C04074,Free,Social Ads,4.5,0,-100.0
+C04089,Premium,Organic Search,4.5,0,-100.0
+C04309,Free,App Store,4.5,0,-100.0
+C00709,Free,Organic Search,4.0,0,-100.0
+C00765,Free,Organic Search,4.0,0,-100.0
+C01266,Premium,Social Ads,4.0,0,-100.0
+C01332,Free,Social Ads,4.0,0,-100.0
+C01649,Free,Social Ads,4.0,0,-100.0
+C01711,Free,Social Ads,4.0,0,-100.0
+C02140,Free,Partner Bank,4.0,0,-100.0
+C02567,Free,Organic Search,4.0,0,-100.0
+C03169,Free,Partner Bank,4.0,0,-100.0
+C03201,Free,App Store,4.0,0,-100.0
+C03395,Premium,App Store,4.0,0,-100.0
+C04008,Free,Social Ads,4.0,0,-100.0
+C04582,Premium,App Store,4.0,0,-100.0
+C04641,Free,Social Ads,4.0,0,-100.0
+C04775,Premium,Organic Search,4.0,0,-100.0
+C03681,Premium,App Store,9.0,1,-89.0
+C04340,Free,App Store,9.0,1,-89.0
+C01894,Premium,Referral,7.5,1,-87.0
+C04789,Free,Referral,7.5,1,-87.0
+C00795,Premium,App Store,7.0,1,-86.0
+C00916,Premium,Social Ads,13.0,2,-85.0
+C04810,Premium,Organic Search,6.5,1,-85.0
+C04782,Premium,Organic Search,6.0,1,-83.0
+C00437,Premium,Organic Search,5.5,1,-82.0
+C01021,Premium,Organic Search,5.5,1,-82.0
+C01814,Free,Social Ads,5.5,1,-82.0
+C04656,Free,Referral,5.5,1,-82.0
+C03760,Premium,App Store,10.0,2,-80.0
+C02524,Premium,Partner Bank,5.0,1,-80.0
+C03332,Free,App Store,5.0,1,-80.0
+C03439,Premium,Organic Search,5.0,1,-80.0
+C04387,Premium,Referral,5.0,1,-80.0
+C02447,Free,Referral,14.5,3,-79.0
+C03896,Premium,Organic Search,9.5,2,-79.0
+C01472,Free,App Store,4.5,1,-78.0
+C02477,Free,Social Ads,4.5,1,-78.0
+C02536,Free,Referral,4.5,1,-78.0
+C02600,Premium,App Store,4.5,1,-78.0
+C04362,Free,Referral,8.5,2,-76.0
+C01099,Premium,Referral,8.0,2,-75.0
+C02996,Premium,Referral,8.0,2,-75.0
+C01746,Premium,Referral,4.0,1,-75.0
+C02247,Free,Organic Search,4.0,1,-75.0
+C03488,Premium,App Store,4.0,1,-75.0
+C03511,Premium,Organic Search,4.0,1,-75.0
+C04919,Premium,Social Ads,4.0,1,-75.0
+C01546,Free,App Store,7.5,2,-73.0
+C01879,Free,App Store,7.5,2,-73.0
+C00587,Free,Referral,14.5,4,-72.0
+C01753,Free,Organic Search,10.5,3,-71.0
+C02829,Premium,Referral,10.5,3,-71.0
+C00417,Free,App Store,7.0,2,-71.0
+C00990,Premium,Referral,7.0,2,-71.0
+C01836,Premium,Organic Search,7.0,2,-71.0
+C02819,Premium,Social Ads,7.0,2,-71.0
+C03569,Free,Organic Search,7.0,2,-71.0
+C03601,Free,Organic Search,7.0,2,-71.0
+C02863,Free,Social Ads,10.0,3,-70.0
+C04588,Free,Social Ads,10.0,3,-70.0
+C01614,Free,Referral,13.0,4,-69.0
+C01001,Free,App Store,6.5,2,-69.0
+C03463,Free,App Store,6.5,2,-69.0
+C03566,Premium,Social Ads,6.5,2,-69.0
+C04186,Premium,Organic Search,6.5,2,-69.0
+C00156,Free,Partner Bank,15.5,5,-68.0
+C00568,Free,Social Ads,12.5,4,-68.0
+C02359,Free,App Store,12.5,4,-68.0
+C03664,Free,Social Ads,9.5,3,-68.0
+C04112,Premium,Referral,9.5,3,-68.0
+C01956,Free,Social Ads,18.0,6,-67.0
+C04751,Free,App Store,12.0,4,-67.0
+C03834,Free,Partner Bank,9.0,3,-67.0
+C00014,Free,App Store,6.0,2,-67.0
+C00124,Premium,Partner Bank,6.0,2,-67.0
+C00269,Free,Organic Search,6.0,2,-67.0
+C00762,Premium,Organic Search,6.0,2,-67.0
+C01088,Free,Organic Search,6.0,2,-67.0
+C01904,Premium,Referral,6.0,2,-67.0
+C03173,Free,Partner Bank,6.0,2,-67.0
+C00209,Free,Referral,8.5,3,-65.0
+C02514,Premium,Organic Search,8.5,3,-65.0
+C02724,Free,Social Ads,8.5,3,-65.0
+C04292,Premium,Partner Bank,8.5,3,-65.0
+C04924,Free,Organic Search,8.5,3,-65.0
+C00211,Premium,App Store,5.5,2,-64.0
+C00598,Free,Partner Bank,5.5,2,-64.0
+C00609,Free,Organic Search,5.5,2,-64.0
+C00999,Free,Organic Search,5.5,2,-64.0
+C01003,Premium,Partner Bank,5.5,2,-64.0
+C01635,Premium,App Store,5.5,2,-64.0
+C01715,Premium,Organic Search,5.5,2,-64.0
+C03710,Free,Referral,5.5,2,-64.0
+C04175,Free,Referral,5.5,2,-64.0
+C02875,Free,App Store,8.0,3,-63.0
+C03705,Free,Organic Search,8.0,3,-63.0
+C03796,Premium,Organic Search,8.0,3,-63.0
+C04765,Premium,Organic Search,8.0,3,-63.0
+C00396,Free,Social Ads,10.5,4,-62.0
+C03186,Premium,Social Ads,10.5,4,-62.0
+C04060,Free,Partner Bank,10.5,4,-62.0
+C01709,Free,Referral,10.0,4,-60.0
+C04616,Free,Organic Search,10.0,4,-60.0
+C01935,Premium,Referral,7.5,3,-60.0
+C02015,Premium,Social Ads,7.5,3,-60.0
+C03270,Free,Social Ads,7.5,3,-60.0
+C03317,Free,Organic Search,7.5,3,-60.0
+C00049,Premium,App Store,5.0,2,-60.0
+C00426,Free,Referral,5.0,2,-60.0
+C00702,Premium,Social Ads,5.0,2,-60.0
+C01188,Premium,App Store,5.0,2,-60.0
+C01603,Premium,Organic Search,5.0,2,-60.0
+C02415,Premium,Organic Search,5.0,2,-60.0
+C02634,Premium,Organic Search,5.0,2,-60.0
+C02935,Free,Partner Bank,5.0,2,-60.0
+C03354,Free,Organic Search,5.0,2,-60.0
+C03506,Premium,Organic Search,5.0,2,-60.0
+C03642,Free,Referral,5.0,2,-60.0
+C04184,Premium,Referral,5.0,2,-60.0
+C04553,Premium,Referral,5.0,2,-60.0
+C00888,Free,Referral,12.0,5,-58.0
+C01912,Free,App Store,12.0,5,-58.0
+C03716,Premium,App Store,12.0,5,-58.0
+C00654,Free,Referral,9.5,4,-58.0
+C01666,Free,Social Ads,9.5,4,-58.0
+C01844,Premium,Partner Bank,7.0,3,-57.0
+C01952,Free,Referral,7.0,3,-57.0
+C02057,Free,Partner Bank,7.0,3,-57.0
+C02230,Free,Referral,7.0,3,-57.0
+C03158,Free,Partner Bank,7.0,3,-57.0
+C02507,Free,Partner Bank,13.5,6,-56.0
+C03050,Premium,Social Ads,13.5,6,-56.0
+C00286,Free,App Store,9.0,4,-56.0
+C00569,Premium,App Store,9.0,4,-56.0
+C00735,Premium,Social Ads,9.0,4,-56.0
+C04244,Premium,Organic Search,9.0,4,-56.0
+C04461,Premium,Partner Bank,9.0,4,-56.0
+C00012,Premium,Social Ads,4.5,2,-56.0
+C00195,Free,App Store,4.5,2,-56.0
+C00853,Premium,Social Ads,4.5,2,-56.0
+C01540,Premium,Social Ads,4.5,2,-56.0
+C01586,Free,Referral,4.5,2,-56.0
+C04971,Free,Organic Search,4.5,2,-56.0
+C02691,Premium,Social Ads,11.0,5,-55.0
+C02692,Free,Organic Search,11.0,5,-55.0
+C03666,Free,App Store,11.0,5,-55.0
+C04825,Free,Partner Bank,13.0,6,-54.0
+C00710,Premium,Organic Search,6.5,3,-54.0
+C01539,Premium,App Store,6.5,3,-54.0
+C01755,Free,Social Ads,6.5,3,-54.0
+C01999,Premium,Organic Search,6.5,3,-54.0
+C02006,Premium,Referral,6.5,3,-54.0
+C02353,Free,App Store,6.5,3,-54.0
+C02917,Free,Partner Bank,6.5,3,-54.0
+C03351,Premium,Partner Bank,6.5,3,-54.0
+C03645,Free,Organic Search,6.5,3,-54.0
+C04265,Free,Partner Bank,6.5,3,-54.0
+C04651,Free,App Store,6.5,3,-54.0
+C01030,Free,Referral,19.0,9,-53.0
+C00895,Free,Partner Bank,17.0,8,-53.0
+C03069,Premium,App Store,15.0,7,-53.0
+C02856,Free,Referral,8.5,4,-53.0
+C03799,Premium,Partner Bank,8.5,4,-53.0
+C04366,Free,Partner Bank,8.5,4,-53.0
+C00263,Free,Referral,14.5,7,-52.0
+C00467,Premium,Partner Bank,14.5,7,-52.0
+C03372,Premium,Organic Search,14.5,7,-52.0
+C03132,Premium,Social Ads,12.5,6,-52.0
+C00332,Premium,Partner Bank,10.5,5,-52.0
+C00642,Free,Organic Search,10.5,5,-52.0
+C02479,Premium,Organic Search,10.5,5,-52.0
+C02597,Free,Organic Search,10.5,5,-52.0
+C04288,Premium,Organic Search,10.5,5,-52.0
+C01661,Free,Referral,18.5,9,-51.0
+C02992,Free,Partner Bank,22.0,11,-50.0
+C02698,Premium,Social Ads,18.0,9,-50.0
+C01520,Premium,Social Ads,12.0,6,-50.0
+C02575,Premium,Referral,12.0,6,-50.0
+C03625,Free,Referral,12.0,6,-50.0
+C01065,Free,Organic Search,10.0,5,-50.0
+C03146,Premium,App Store,10.0,5,-50.0
+C00204,Premium,Organic Search,8.0,4,-50.0
+C00267,Premium,Partner Bank,8.0,4,-50.0
+C00643,Free,Referral,8.0,4,-50.0
+C00885,Free,Social Ads,8.0,4,-50.0
+C01732,Free,Referral,8.0,4,-50.0
+C01748,Premium,Social Ads,8.0,4,-50.0
+C02616,Free,Social Ads,8.0,4,-50.0
+C03002,Premium,App Store,8.0,4,-50.0
+C03457,Premium,Referral,8.0,4,-50.0
+C03520,Premium,Organic Search,8.0,4,-50.0
+C03810,Free,App Store,8.0,4,-50.0
+C03991,Free,Referral,8.0,4,-50.0
+C04834,Premium,Social Ads,8.0,4,-50.0
+C00034,Free,Social Ads,6.0,3,-50.0
+C00278,Premium,Organic Search,6.0,3,-50.0
+C00460,Free,Referral,6.0,3,-50.0
+C00535,Premium,Organic Search,6.0,3,-50.0
+C01103,Premium,App Store,6.0,3,-50.0
+C01302,Premium,Social Ads,6.0,3,-50.0
+C01381,Free,Partner Bank,6.0,3,-50.0
+C02855,Premium,Organic Search,6.0,3,-50.0
+C02894,Premium,Referral,6.0,3,-50.0
+C03757,Premium,Referral,6.0,3,-50.0
+C03954,Free,Organic Search,6.0,3,-50.0
+C04339,Free,Partner Bank,6.0,3,-50.0
+C04955,Premium,App Store,6.0,3,-50.0
+C00045,Premium,Organic Search,4.0,2,-50.0
+C00675,Free,App Store,4.0,2,-50.0
+C01507,Free,Social Ads,4.0,2,-50.0
+C01911,Premium,Referral,4.0,2,-50.0
+C02004,Premium,Referral,4.0,2,-50.0
+C02693,Premium,App Store,4.0,2,-50.0
+C02832,Free,Organic Search,4.0,2,-50.0
+C03340,Free,Referral,4.0,2,-50.0
+C03521,Premium,Social Ads,4.0,2,-50.0
+C04381,Free,App Store,4.0,2,-50.0
+C04793,Premium,App Store,4.0,2,-50.0
