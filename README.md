@@ -1,6 +1,6 @@
 # InvestEase — Customer Churn & Product Analytics
 
-![tests](https://github.com/YOUR_GITHUB_USERNAME/fintech-customer-analytics/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/DolwinMenezes/my-investease/actions/workflows/tests.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.11%2B-blue) ![sql](https://img.shields.io/badge/SQL-SQLite%20%7C%20MySQL-orange) ![powerbi](https://img.shields.io/badge/Power%20BI-dashboard-yellow)
 
 An end-to-end analytics project for **InvestEase**, a fictional Australian investment app (ETFs, shares, managed funds, crypto).
@@ -54,8 +54,8 @@ It covers the full analyst workflow: **raw messy data → cleaning → SQL analy
 ## Run it yourself
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/fintech-customer-analytics.git
-cd fintech-customer-analytics
+git clone https://github.com/DolwinMenezes/my-investease.git
+cd my-investease
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
